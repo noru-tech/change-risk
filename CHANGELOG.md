@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-11
+
 ### Changed
 - TLS for the collectors now uses the `aws-lc-rs` crypto provider instead of `ring`, following the
   `ureq` 3.6 default for its `rustls` feature.
@@ -47,7 +49,8 @@ All notable changes to this project are documented here. The format is based on
     retroactive review is due.
   - A GitHub Action and a GitLab CI/CD component.
 
-[Unreleased]: https://github.com/noru-tech/change-risk/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/noru-tech/change-risk/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/noru-tech/change-risk/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/noru-tech/change-risk/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/noru-tech/change-risk/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/noru-tech/change-risk/releases/tag/v0.1.0
