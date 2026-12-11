@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+- TLS for the collectors now uses the `aws-lc-rs` crypto provider instead of `ring`, following the
+  `ureq` 3.6 default for its `rustls` feature.
+
 ## [0.3.0] - 2026-11-20
 
 ### Changed
