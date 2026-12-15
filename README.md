@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/assets/change-risk-logo.png" alt="change-risk logo" width="480">
+</p>
+
 # change-risk
 
 > How risky is this change, and which controls must it therefore meet? Deterministically, from
